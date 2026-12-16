@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796562017589,
+  "lastUpdate": 1797380113728,
   "repoUrl": "https://github.com/Jotrorox/dodo",
   "entries": {
     "Standard library (Ubuntu 24.04 x86-64, -O3)": [
@@ -6725,6 +6725,1351 @@ window.BENCHMARK_DATA = {
             "range": "71441 to 72644",
             "unit": "ns/request",
             "extra": "p95 latency 1297.0 us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Johannes Müller",
+            "username": "Jotrorox",
+            "email": "mail@jotrorox.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "ed1b5538a38dc678acd108eee8d5562b1baf24f1",
+          "message": "Merge pull request #145 from Jotrorox/dependabot/npm_and_yarn/docs/npm_and_yarn-b7408c6a29\n\nbuild(deps): bump astro from 7.3.3 to 7.4.7 in /docs in the npm_and_yarn group across 1 directory",
+          "timestamp": "2026-11-15T11:28:29Z",
+          "url": "https://github.com/Jotrorox/dodo/commit/ed1b5538a38dc678acd108eee8d5562b1baf24f1"
+        },
+        "date": 1797380112939,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "json.parse.record -O3",
+            "value": 153.1681908845129,
+            "range": "152.745 to 153.420",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.derived -O3",
+            "value": 338.88002231590207,
+            "range": "336.557 to 339.890",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.encode.derived -O3",
+            "value": 296.8701788466692,
+            "range": "296.537 to 298.872",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.escaped -O3",
+            "value": 2718.494848868384,
+            "range": "2714.600 to 2731.939",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.array_256 -O3",
+            "value": 1490.2435405302265,
+            "range": "1487.116 to 1498.766",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.array_4096 -O3",
+            "value": 23688.278262950113,
+            "range": "23671.594 to 23754.082",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.array_16384 -O3",
+            "value": 94724.49713467048,
+            "range": "94641.339 to 94817.028",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.object_32 -O3",
+            "value": 7483.218413028929,
+            "range": "7469.373 to 7563.073",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse_indexed.object_32 -O3",
+            "value": 1442.0047572694737,
+            "range": "1438.067 to 1457.879",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.object_256 -O3",
+            "value": 475300.57446808513,
+            "range": "473771.154 to 477978.414",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse_indexed.object_256 -O3",
+            "value": 9641.882104251741,
+            "range": "9630.507 to 9830.294",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.object_1024 -O3",
+            "value": 7699388.04,
+            "range": "7644795.360 to 7750150.920",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse_indexed.object_1024 -O3",
+            "value": 43872.18605164423,
+            "range": "43753.526 to 43914.631",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.parse.ascii -O3",
+            "value": 246.91136578855145,
+            "range": "246.672 to 247.337",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.equal.ascii -O3",
+            "value": 108.20465029076615,
+            "range": "107.217 to 109.683",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decoded_len.ascii -O3",
+            "value": 1.64097059,
+            "range": "1.639 to 1.646",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decode.ascii -O3",
+            "value": 136.11854877904608,
+            "range": "135.825 to 141.604",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.parse.utf8 -O3",
+            "value": 318.0915697604294,
+            "range": "317.022 to 320.322",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.equal.utf8 -O3",
+            "value": 62.96455266103056,
+            "range": "62.508 to 63.549",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decoded_len.utf8 -O3",
+            "value": 1.64068917,
+            "range": "1.639 to 1.655",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decode.utf8 -O3",
+            "value": 82.13009072614011,
+            "range": "81.754 to 82.257",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.parse.escaped -O3",
+            "value": 593.9962525611992,
+            "range": "592.871 to 595.402",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.equal.escaped -O3",
+            "value": 1195.3282782430026,
+            "range": "1189.895 to 1203.569",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decoded_len.escaped -O3",
+            "value": 707.2550637099012,
+            "range": "706.582 to 719.259",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.string.decode.escaped -O3",
+            "value": 1713.4401683858187,
+            "range": "1707.310 to 1731.524",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.fixed_array_16 -O3",
+            "value": 107.38032242815567,
+            "range": "105.827 to 108.726",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.fixed_array_16 -O3",
+            "value": 279.1087940632873,
+            "range": "273.411 to 289.569",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.fixed_array_64 -O3",
+            "value": 391.19713470181455,
+            "range": "389.598 to 396.416",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.fixed_array_64 -O3",
+            "value": 1086.0615357254012,
+            "range": "1082.390 to 1094.512",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse.fixed_array_256 -O3",
+            "value": 1412.6330506190875,
+            "range": "1405.781 to 1431.101",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.fixed_array_256 -O3",
+            "value": 5225.001199134537,
+            "range": "5199.404 to 5261.102",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse_indexed.struct_16 -O3",
+            "value": 512.6380492344969,
+            "range": "511.436 to 513.396",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode_indexed.struct_16 -O3",
+            "value": 971.902894266465,
+            "range": "970.659 to 973.460",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.struct_16 -O3",
+            "value": 2672.48013227083,
+            "range": "2668.441 to 2719.763",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.parse_indexed.struct_64 -O3",
+            "value": 1943.113066281915,
+            "range": "1940.551 to 1946.835",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode_indexed.struct_64 -O3",
+            "value": 4117.674504313451,
+            "range": "4114.904 to 4152.659",
+            "unit": "ns/op"
+          },
+          {
+            "name": "json.decode.struct_64 -O3",
+            "value": 37369.7,
+            "range": "37336.692 to 37792.333",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.sorted.8 -O3",
+            "value": 47.89793823875811,
+            "range": "47.652 to 48.138",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.indexed.8 -O3",
+            "value": 39.01878045277481,
+            "range": "38.828 to 40.656",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.unsorted.8 -O3",
+            "value": 133.70453037373176,
+            "range": "133.346 to 134.711",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.decode_path -O3",
+            "value": 30.67849324561048,
+            "range": "30.479 to 30.753",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.application -O3",
+            "value": 642.7762114450973,
+            "range": "640.928 to 668.449",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.sorted.64 -O3",
+            "value": 68.30855316210558,
+            "range": "67.877 to 69.164",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.indexed.64 -O3",
+            "value": 49.281593928923854,
+            "range": "49.180 to 52.414",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.unsorted.64 -O3",
+            "value": 886.247580941128,
+            "range": "884.178 to 900.992",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.sorted.256 -O3",
+            "value": 79.57683902327462,
+            "range": "79.362 to 80.231",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.indexed.256 -O3",
+            "value": 55.37667063454812,
+            "range": "55.205 to 55.711",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.unsorted.256 -O3",
+            "value": 3355.0644960166264,
+            "range": "3341.281 to 3374.561",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.sorted.2048 -O3",
+            "value": 123.0903571894564,
+            "range": "122.913 to 123.431",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.indexed.2048 -O3",
+            "value": 125.77211532531219,
+            "range": "125.515 to 129.492",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.router.unsorted.2048 -O3",
+            "value": 26261.298983481574,
+            "range": "26130.320 to 26524.791",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.headers.indexed.32 -O3",
+            "value": 3572.860605844872,
+            "range": "3548.406 to 3641.105",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.headers.sequential.32 -O3",
+            "value": 237.38479893120476,
+            "range": "232.558 to 241.137",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.parameters.uncached -O3",
+            "value": 62.798226990463725,
+            "range": "61.912 to 63.610",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.parameters.captured -O3",
+            "value": 4.875213821931028,
+            "range": "4.855 to 4.944",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.path.checked -O3",
+            "value": 97.64914622940964,
+            "range": "97.196 to 98.062",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.path.validated -O3",
+            "value": 46.756133030933796,
+            "range": "46.573 to 47.124",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.scan.8 -O3",
+            "value": 173.822266,
+            "range": "171.227 to 174.486",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.indexed.8 -O3",
+            "value": 129.69338041447136,
+            "range": "128.583 to 131.002",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.scan.8 -O3",
+            "value": 194.09347,
+            "range": "190.381 to 195.308",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.indexed.8 -O3",
+            "value": 154.97076477122954,
+            "range": "152.089 to 158.553",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.scan.8 -O3",
+            "value": 174.226748,
+            "range": "163.645 to 176.618",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.indexed.8 -O3",
+            "value": 130.1695891000396,
+            "range": "129.326 to 132.357",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.scan.8 -O3",
+            "value": 175.665336,
+            "range": "174.862 to 177.098",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.indexed.8 -O3",
+            "value": 131.45915897721358,
+            "range": "130.344 to 132.157",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.scan.8 -O3",
+            "value": 442.06138439374445,
+            "range": "439.139 to 445.356",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.indexed.8 -O3",
+            "value": 664.307945757032,
+            "range": "653.723 to 666.531",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.scan.8 -O3",
+            "value": 381.67348889339655,
+            "range": "378.156 to 386.868",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.indexed.8 -O3",
+            "value": 619.3071323364509,
+            "range": "615.393 to 622.803",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.scan.8 -O3",
+            "value": 449.67314098053015,
+            "range": "439.983 to 452.245",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.indexed.8 -O3",
+            "value": 665.2700289559727,
+            "range": "660.882 to 671.543",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.scan.8 -O3",
+            "value": 446.691311688608,
+            "range": "442.309 to 456.721",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.indexed.8 -O3",
+            "value": 666.3163511591802,
+            "range": "664.245 to 667.353",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.scan.8 -O3",
+            "value": 618.2860068162454,
+            "range": "611.160 to 623.160",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.indexed.8 -O3",
+            "value": 1001.8632897770946,
+            "range": "997.213 to 1006.512",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.scan.8 -O3",
+            "value": 556.2180115284709,
+            "range": "551.232 to 564.113",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.indexed.8 -O3",
+            "value": 941.4776083102986,
+            "range": "929.353 to 950.495",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.scan.8 -O3",
+            "value": 621.4632846469802,
+            "range": "614.721 to 625.287",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.indexed.8 -O3",
+            "value": 1004.3341902832985,
+            "range": "997.362 to 1020.607",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.scan.8 -O3",
+            "value": 622.2885375967426,
+            "range": "611.369 to 639.585",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.indexed.8 -O3",
+            "value": 1003.6418772881655,
+            "range": "995.813 to 1013.065",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.scan.8 -O3",
+            "value": 471.04397305305366,
+            "range": "466.619 to 474.006",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.indexed.8 -O3",
+            "value": 784.964169596981,
+            "range": "775.706 to 795.769",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.scan.8 -O3",
+            "value": 381.7438560068354,
+            "range": "375.825 to 386.741",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.indexed.8 -O3",
+            "value": 617.9290930756985,
+            "range": "614.885 to 621.704",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.scan.8 -O3",
+            "value": 469.2402285803368,
+            "range": "468.078 to 478.710",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.indexed.8 -O3",
+            "value": 783.2433482833104,
+            "range": "778.068 to 791.556",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.scan.8 -O3",
+            "value": 473.56499850808615,
+            "range": "471.444 to 479.635",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.indexed.8 -O3",
+            "value": 783.792129905657,
+            "range": "782.066 to 792.170",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.scan.8 -O3",
+            "value": 607.6027799162267,
+            "range": "602.793 to 610.122",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.indexed.8 -O3",
+            "value": 878.000970860933,
+            "range": "873.358 to 884.239",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.scan.8 -O3",
+            "value": 381.47485888620395,
+            "range": "378.033 to 384.757",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.indexed.8 -O3",
+            "value": 621.1822615489697,
+            "range": "617.485 to 624.189",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.scan.8 -O3",
+            "value": 603.77390966551,
+            "range": "597.502 to 604.872",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.indexed.8 -O3",
+            "value": 877.0462452992535,
+            "range": "872.139 to 885.039",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.scan.8 -O3",
+            "value": 606.1774625865535,
+            "range": "600.256 to 618.869",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.indexed.8 -O3",
+            "value": 874.1340285926492,
+            "range": "869.801 to 879.210",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.scan.64 -O3",
+            "value": 1056.6182925911996,
+            "range": "1043.772 to 1076.155",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.indexed.64 -O3",
+            "value": 268.2532696708391,
+            "range": "267.290 to 270.719",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.scan.64 -O3",
+            "value": 1075.7704608811193,
+            "range": "1066.008 to 1089.800",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.indexed.64 -O3",
+            "value": 323.3272196222484,
+            "range": "321.140 to 326.338",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.scan.64 -O3",
+            "value": 1060.5869586739825,
+            "range": "1047.937 to 1068.710",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.indexed.64 -O3",
+            "value": 271.4283257989495,
+            "range": "269.401 to 273.624",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.scan.64 -O3",
+            "value": 1068.156426050658,
+            "range": "1058.527 to 1073.451",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.indexed.64 -O3",
+            "value": 269.9460276157886,
+            "range": "269.313 to 273.964",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.scan.64 -O3",
+            "value": 2695.9220166512487,
+            "range": "2633.610 to 2717.313",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.indexed.64 -O3",
+            "value": 4030.6899085822365,
+            "range": "4011.254 to 4066.957",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.scan.64 -O3",
+            "value": 2379.3990086156027,
+            "range": "2335.806 to 2380.678",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.indexed.64 -O3",
+            "value": 3711.6207981664725,
+            "range": "3693.871 to 3773.599",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.scan.64 -O3",
+            "value": 2698.0518244456957,
+            "range": "2662.056 to 2723.984",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.indexed.64 -O3",
+            "value": 4055.282556435063,
+            "range": "3922.017 to 4080.848",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.scan.64 -O3",
+            "value": 2678.0982460672867,
+            "range": "2646.033 to 2726.986",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.indexed.64 -O3",
+            "value": 4050.3061141827166,
+            "range": "4004.796 to 4123.147",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.scan.64 -O3",
+            "value": 3758.3032807127524,
+            "range": "3727.886 to 3802.949",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.indexed.64 -O3",
+            "value": 5256.354366664937,
+            "range": "5197.488 to 5300.426",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.scan.64 -O3",
+            "value": 3488.9020273135975,
+            "range": "3435.320 to 3526.304",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.indexed.64 -O3",
+            "value": 5058.866690366157,
+            "range": "4975.049 to 5104.613",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.scan.64 -O3",
+            "value": 3778.5573067477917,
+            "range": "3750.892 to 3813.791",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.indexed.64 -O3",
+            "value": 5262.7969989337635,
+            "range": "5221.121 to 5477.285",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.scan.64 -O3",
+            "value": 3784.899469679502,
+            "range": "3730.149 to 3827.590",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.indexed.64 -O3",
+            "value": 5289.329545454545,
+            "range": "5178.165 to 5339.221",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.scan.64 -O3",
+            "value": 2689.2387106258434,
+            "range": "2684.075 to 2744.781",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.indexed.64 -O3",
+            "value": 4449.0641407785215,
+            "range": "4393.404 to 4669.743",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.scan.64 -O3",
+            "value": 2393.210620354488,
+            "range": "2351.771 to 2446.577",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.indexed.64 -O3",
+            "value": 3696.0483864894377,
+            "range": "3672.745 to 3869.841",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.scan.64 -O3",
+            "value": 2722.43905948829,
+            "range": "2691.401 to 2757.141",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.indexed.64 -O3",
+            "value": 4445.723405165042,
+            "range": "4410.281 to 4454.446",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.scan.64 -O3",
+            "value": 2707.3736354110015,
+            "range": "2677.509 to 2729.093",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.indexed.64 -O3",
+            "value": 4437.18983665269,
+            "range": "4377.218 to 4456.961",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.scan.64 -O3",
+            "value": 2827.5078930074524,
+            "range": "2773.782 to 2877.557",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.indexed.64 -O3",
+            "value": 4257.246771757398,
+            "range": "4227.472 to 4315.610",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.scan.64 -O3",
+            "value": 2380.301091531544,
+            "range": "2327.812 to 2429.945",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.indexed.64 -O3",
+            "value": 3807.882133879527,
+            "range": "3750.165 to 3823.649",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.scan.64 -O3",
+            "value": 2846.449588853024,
+            "range": "2787.846 to 2885.375",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.indexed.64 -O3",
+            "value": 4238.535483601246,
+            "range": "4221.349 to 4249.099",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.scan.64 -O3",
+            "value": 2836.3681250181207,
+            "range": "2796.258 to 2890.418",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.indexed.64 -O3",
+            "value": 4245.757294985746,
+            "range": "4222.540 to 4275.604",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.scan.256 -O3",
+            "value": 3973.212075878164,
+            "range": "3944.730 to 4032.373",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.indexed.256 -O3",
+            "value": 307.2558168268347,
+            "range": "305.307 to 323.004",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.scan.256 -O3",
+            "value": 4011.9580978250015,
+            "range": "3970.611 to 4025.151",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.indexed.256 -O3",
+            "value": 391.9397836277719,
+            "range": "389.777 to 395.301",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.scan.256 -O3",
+            "value": 3993.8828660195672,
+            "range": "3969.929 to 4013.836",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.indexed.256 -O3",
+            "value": 309.9073464279422,
+            "range": "307.685 to 312.187",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.scan.256 -O3",
+            "value": 3964.3928948651283,
+            "range": "3897.914 to 4047.965",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.indexed.256 -O3",
+            "value": 310.27810592695926,
+            "range": "307.289 to 311.874",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.scan.256 -O3",
+            "value": 10400.59126299838,
+            "range": "10301.367 to 10635.725",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.indexed.256 -O3",
+            "value": 18125.4763,
+            "range": "17937.769 to 18696.021",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.scan.256 -O3",
+            "value": 9338.99269252389,
+            "range": "9216.312 to 9478.308",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.indexed.256 -O3",
+            "value": 17145.6819,
+            "range": "17000.957 to 17418.997",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.scan.256 -O3",
+            "value": 10424.05796582421,
+            "range": "10336.456 to 10469.759",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.indexed.256 -O3",
+            "value": 17938.14,
+            "range": "17917.030 to 18115.343",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.scan.256 -O3",
+            "value": 10426.540245494907,
+            "range": "10342.657 to 10547.386",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.indexed.256 -O3",
+            "value": 18207.2307,
+            "range": "18023.408 to 18307.821",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.scan.256 -O3",
+            "value": 14663.917711252028,
+            "range": "14451.680 to 14933.024",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.indexed.256 -O3",
+            "value": 23448.214533700466,
+            "range": "23274.920 to 23952.884",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.scan.256 -O3",
+            "value": 13649.420842785454,
+            "range": "13397.789 to 13791.395",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.indexed.256 -O3",
+            "value": 22514.396286958516,
+            "range": "22255.265 to 22950.135",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.scan.256 -O3",
+            "value": 14664.025454277937,
+            "range": "14546.913 to 14859.091",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.indexed.256 -O3",
+            "value": 23425.78049881503,
+            "range": "23034.761 to 23591.624",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.scan.256 -O3",
+            "value": 14814.965573286052,
+            "range": "14622.074 to 14973.197",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.indexed.256 -O3",
+            "value": 23726.16024295969,
+            "range": "23453.612 to 23898.681",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.scan.256 -O3",
+            "value": 10511.827511591962,
+            "range": "10290.753 to 10642.554",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.indexed.256 -O3",
+            "value": 19106.9959,
+            "range": "18963.521 to 19404.546",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.scan.256 -O3",
+            "value": 9235.135302197803,
+            "range": "8789.551 to 9377.087",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.indexed.256 -O3",
+            "value": 17045.8186,
+            "range": "16923.425 to 17148.069",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.scan.256 -O3",
+            "value": 10527.260234072975,
+            "range": "10473.796 to 11220.980",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.indexed.256 -O3",
+            "value": 19165.956074766356,
+            "range": "18951.895 to 19817.887",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.scan.256 -O3",
+            "value": 10388.464365083466,
+            "range": "10245.751 to 10562.663",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.indexed.256 -O3",
+            "value": 19117.2871,
+            "range": "18979.217 to 19195.370",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.scan.256 -O3",
+            "value": 10610.397709279003,
+            "range": "10557.186 to 10703.861",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.indexed.256 -O3",
+            "value": 18586.8391,
+            "range": "18340.094 to 18628.939",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.scan.256 -O3",
+            "value": 9318.87457611153,
+            "range": "9194.384 to 9455.597",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.indexed.256 -O3",
+            "value": 17243.5065,
+            "range": "17023.138 to 17325.817",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.scan.256 -O3",
+            "value": 10637.687001003967,
+            "range": "10462.503 to 10684.372",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.indexed.256 -O3",
+            "value": 18518.1923,
+            "range": "18254.635 to 18699.262",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.scan.256 -O3",
+            "value": 10622.003309374839,
+            "range": "10528.050 to 10748.696",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.indexed.256 -O3",
+            "value": 18532.616,
+            "range": "18516.736 to 18860.020",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.scan.2048 -O3",
+            "value": 30403.042302798982,
+            "range": "30040.857 to 30670.380",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.hit.indexed.2048 -O3",
+            "value": 328.02801021958976,
+            "range": "327.409 to 330.987",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.scan.2048 -O3",
+            "value": 30561.54517935523,
+            "range": "30272.690 to 30791.785",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.miss.indexed.2048 -O3",
+            "value": 427.1171170215475,
+            "range": "426.302 to 430.814",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.scan.2048 -O3",
+            "value": 30470.878617363345,
+            "range": "30346.099 to 31023.713",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.head.indexed.2048 -O3",
+            "value": 330.2530586504099,
+            "range": "328.747 to 331.210",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.scan.2048 -O3",
+            "value": 30330.037935323384,
+            "range": "30036.588 to 30497.919",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.distinct.method_not_allowed.indexed.2048 -O3",
+            "value": 330.90172503834424,
+            "range": "329.917 to 333.881",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.scan.2048 -O3",
+            "value": 83480.7802631579,
+            "range": "82951.601 to 84747.501",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.hit.indexed.2048 -O3",
+            "value": 110877.74679860302,
+            "range": "110041.664 to 111656.977",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.scan.2048 -O3",
+            "value": 73941.08285714286,
+            "range": "73688.768 to 75081.502",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.miss.indexed.2048 -O3",
+            "value": 102677.0925925926,
+            "range": "101708.990 to 103829.735",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.scan.2048 -O3",
+            "value": 83575.52598491199,
+            "range": "83095.758 to 84253.259",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.head.indexed.2048 -O3",
+            "value": 110767.01631963984,
+            "range": "109484.719 to 111455.674",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.scan.2048 -O3",
+            "value": 83412.90385429903,
+            "range": "81492.803 to 84746.520",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.shared.method_not_allowed.indexed.2048 -O3",
+            "value": 110271.70708748615,
+            "range": "109521.771 to 111542.878",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.scan.2048 -O3",
+            "value": 117734.07138744963,
+            "range": "116624.892 to 119589.146",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.hit.indexed.2048 -O3",
+            "value": 152738.21655065738,
+            "range": "151956.985 to 154862.244",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.scan.2048 -O3",
+            "value": 109061.65200868621,
+            "range": "108276.745 to 110834.379",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.miss.indexed.2048 -O3",
+            "value": 143757.15396341463,
+            "range": "143331.466 to 144828.050",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.scan.2048 -O3",
+            "value": 118978.3383084577,
+            "range": "116301.607 to 119673.056",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.head.indexed.2048 -O3",
+            "value": 151741.5169616519,
+            "range": "150745.093 to 152635.878",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.scan.2048 -O3",
+            "value": 117786.09096349492,
+            "range": "117176.478 to 119182.034",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.nested.method_not_allowed.indexed.2048 -O3",
+            "value": 152167.5700729927,
+            "range": "151378.250 to 153594.417",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.scan.2048 -O3",
+            "value": 83721.20783795684,
+            "range": "82436.631 to 85382.219",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.hit.indexed.2048 -O3",
+            "value": 119228.60357142857,
+            "range": "118224.651 to 120830.311",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.scan.2048 -O3",
+            "value": 74622.97347010966,
+            "range": "73089.147 to 75552.359",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.miss.indexed.2048 -O3",
+            "value": 102290.06608606558,
+            "range": "101286.837 to 102667.492",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.scan.2048 -O3",
+            "value": 82927.80041152264,
+            "range": "81541.343 to 84261.240",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.head.indexed.2048 -O3",
+            "value": 119848.77771329076,
+            "range": "119424.034 to 120489.207",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.scan.2048 -O3",
+            "value": 84019.35523695739,
+            "range": "82442.256 to 85659.896",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.wildcard.method_not_allowed.indexed.2048 -O3",
+            "value": 118924.74671240708,
+            "range": "118166.812 to 120061.234",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.scan.2048 -O3",
+            "value": 83621.84908789386,
+            "range": "81968.444 to 84373.395",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.hit.indexed.2048 -O3",
+            "value": 113132.82328106152,
+            "range": "111834.732 to 114532.594",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.scan.2048 -O3",
+            "value": 74906.0639555092,
+            "range": "74001.242 to 75131.243",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.miss.indexed.2048 -O3",
+            "value": 102894.41498993964,
+            "range": "102300.210 to 104053.934",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.scan.2048 -O3",
+            "value": 83211.509255079,
+            "range": "82909.238 to 84629.988",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.head.indexed.2048 -O3",
+            "value": 113763.0225433526,
+            "range": "113443.683 to 114049.024",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.scan.2048 -O3",
+            "value": 83765.519524618,
+            "range": "82866.930 to 86031.808",
+            "unit": "ns/op"
+          },
+          {
+            "name": "web.dynamic.mixed.method_not_allowed.indexed.2048 -O3",
+            "value": 113463.96224256293,
+            "range": "113185.743 to 114014.895",
+            "unit": "ns/op"
+          },
+          {
+            "name": "http.serial.c1 -O3",
+            "value": 135680.205,
+            "range": "133451 to 148833",
+            "unit": "ns/request",
+            "extra": "p95 latency 169.1 us"
+          },
+          {
+            "name": "http.concurrent.c1 -O3",
+            "value": 72036.14,
+            "range": "70412 to 90271",
+            "unit": "ns/request",
+            "extra": "p95 latency 95.5 us"
+          },
+          {
+            "name": "http.concurrent.c8 -O3",
+            "value": 103372.09562499999,
+            "range": "102692 to 104773",
+            "unit": "ns/request",
+            "extra": "p95 latency 1823.3 us"
           }
         ]
       }
